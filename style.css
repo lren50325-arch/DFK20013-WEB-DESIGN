@@ -44,6 +44,7 @@ h3{
     margin-bottom: 8px;
 }
 p{
+    background-color: #ffffff;
     color: #333333;
 }
 .profile-pic{
@@ -90,10 +91,12 @@ ext-link{
 ext-link:hover{
     text-decoration: underline;
 }
-footer,p{
+footer{
+    p{
     background-color: #1e293b;
     color: #ffffff;
     text-align: center;
     padding: 15px;
     margin-top: 40px;
+}
 }
