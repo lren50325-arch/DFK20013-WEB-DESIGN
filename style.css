@@ -90,7 +90,7 @@ ext-link{
 ext-link:hover{
     text-decoration: underline;
 }
-footer{
+footer,p{
     background-color: #1e293b;
     color: #ffffff;
     text-align: center;
