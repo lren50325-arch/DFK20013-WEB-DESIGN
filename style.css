@@ -46,6 +46,7 @@ h3{
 p{
     background-color: #ffffff;
     color: #333333;
+    text-align: left;
 }
 .profile-pic{
     width: 150px;
@@ -78,6 +79,7 @@ tr{
 ul{
     line-height: 1.8;
     padding-left: 22px;
+    text-align: left;
     color: #333333;
 }
 tr:hover{
