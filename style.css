@@ -5,15 +5,18 @@ body {
     background-color: #f4f4f9;
     color: #333333;
 }
+
 header {
     background-color: #1e293b;
     color: #ffffff;
     text-align: center;
     padding: 25px 15px;
 }
+
 header h1 {
     margin: 0 0 12px 0;
 }
+
 nav a {
     color: #ffffff;
     text-decoration: none;
@@ -22,9 +25,11 @@ nav a {
     border-radius: 4px;
     font-weight: bold;
 }
+
 nav a:hover {
     background-color: #3b82f6;
 }
+
 section {
     max-width: 800px;
     margin: 25px auto;
@@ -33,11 +38,13 @@ section {
     border-radius: 8px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
+
 h2 {
     color: #1e293b;
     border-bottom: 2px solid #e2e8f0;
     padding-bottom: 8PX;
 }
+
 h3 {
     color: #1e293b;
     margin-top: 18px;
@@ -53,11 +60,13 @@ h3 {
     display: block;
     margin: 15px auto;
 }
+
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 15px;
 }
+
 th,td {
     border: 1px solid #cbd5e1;
     padding: 12px;
@@ -68,23 +77,28 @@ th {
     background-color: #1e293b;
     color: #ffffff;
 }
+
 tr {
     background-color: #ffffff;
     color: #333333;
 }
+
 ul {
     line-height: 1.8;
     padding-left: 22px;
     color: #333333;
 }
+
 tr:hover {
     background-color: #f1f5f9;
 }
+
 ext-link {
     color: #2563eb;
     font-weight: bold;
     text-decoration: none;
 }
+
 ext-link:hover {
     text-decoration: underline;
 }
@@ -97,6 +111,7 @@ footer {
 form {
     margin-top: 15px;
 }
+
 label {
     display: block;
     font-weight: bold;
@@ -104,6 +119,7 @@ label {
     margin-bottom: 6px;
     color: #1e293b
 }
+
 input[type="text"],
 input[type="email"],
 input[type="tel"],
@@ -117,6 +133,7 @@ textarea {
     font-size: 15px;
     box-sizing: border-box
 }
+
 input:focus,
 select:focus,
 textarea:focus {
@@ -124,6 +141,7 @@ textarea:focus {
     border-color: #3b82f6;
     box-shadow: 0 0 4px rgba(59, 130, 246, 0.4)
 }
+
 .btn-submit,
 .btn-reset {
     margin-top: 18px;
@@ -134,18 +152,22 @@ textarea:focus {
     font-weight: bold;
     cursor: pointer;
 }
+
 .btn-submit {
     background-color: #2563eb;
     color: #ffffff;
     margin-right: 8px;
 }
+
 btn-submit:hover {
     background-color: #1d4ed8;
 }
+
 .btn-reset {
     background-color: #64748b;
     color: #ffffff;
 }
+
 .btn-reset:hover {
     background-color: #475569;
 }
