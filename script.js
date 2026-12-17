@@ -20,8 +20,8 @@ const phone = document.getElementById("phone").value.trim();
 messageBox.className = "";
 
  // Check 1: Required fields must not be empty
-if (fullname === "" || email === "" || message === "") {
-messageBox.textContent = "Please fill in your full name, email, and message.";
+if (fullname === "" || email === "" || message === "" || phone === "") {
+messageBox.textContent = "Please fill in your full name, email, phone and message.";
 messageBox.className = "msg-error";
 return;
 }
@@ -44,8 +44,8 @@ return;
 
 if (phone !== "") {
   const digitsOnly = phone.replace(/-/g, "");
-  if (!/^[0-9-]+$/.test(phone) || digitsOnly.length < 9) {
-    messageBox.textContent = "Please enter a valid phone number (at least 9 digits).";
+  if (!/^[0-9-]+$/.test(phone) || digitsOnly.length < 9 || digitsOnly.length > 12) {
+    messageBox.textContent = "Please enter a valid phone number (9-12 digits).";
     messageBox.className = "msg-error";
     return;
   }
