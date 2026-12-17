@@ -20,7 +20,7 @@
     <section>
         <h2>Contact Me</h2>
         <p>Please fill in the form below to send a message or inquiry</p>
-        <form action="#" method="post">
+        <form id="contactForm" action="#" method="post">
             
             <label for="fullname">Full Name:</label>
             <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
@@ -40,10 +40,14 @@
             
             <label for="message"Message></label>
             <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
-         
+            <p id="charCount">0 / 300 characters</p>> </p>
+
             <button type="submit" class="btn-submit">Send Message</button>
             <button type="reset" class="btn-reset">Clear Form</button>
         </form>
+
+        <!-- Confirmation or error message will appear here -->
+         <div id="formMessage" role="status"></div>
     </section>
     <section>
         <h2>Direct Contact Information</h2>
@@ -57,5 +61,6 @@
      <footer>
         <p>&copy;2026 Ching Jin Zhe</p>
      </footer>
+<script src="script.js"></script>     
 </body>
 </html>
